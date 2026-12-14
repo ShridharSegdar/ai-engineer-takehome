@@ -1,0 +1,3 @@
+{"decision": "Excluding R-35 from worst-three despite high average lateness due to Wed waterlogging force majeure", "quote": "Penalizing R-35 would unfairly penalize the depot head for a force majeure weather event.", "anchor": "turn 45"}
+{"decision": "Defining 'Late' route criteria using P90 lateness > 8m and average lateness > 4m", "quote": "A route is classified as 'systemically late' if its P90 lateness exceeds +8.0 minutes AND its average lateness exceeds +4.0 minutes", "anchor": "turn 45"}
+{"decision": "Applying REC-114 revised runtime for 4xx series vehicles", "quote": "All trips operated by 4xx series vehicles are measured against the revised schedule", "anchor": "turn 45"}
